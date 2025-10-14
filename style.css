@@ -1,0 +1,129 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #f3f3f3, #e6e9ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+    width: 420px;
+    text-align: center;
+}
+
+h1 {
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.person-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.person-item {
+    position: relative;
+}
+
+.person-item input[type="checkbox"] {
+    display: none;
+}
+
+.person-item label {
+    cursor: pointer;
+    border: 2px solid #bbb;
+    border-radius: 12px;
+    padding: 8px 14px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    user-select: none;
+    font-size: 14px;
+}
+
+.person-item input[type="checkbox"]:checked + label {
+    color: white;
+    border: none;
+    animation: colorCycle 3s infinite linear;
+    transform: scale(1.05);
+}
+
+@keyframes colorCycle {
+    0% { background-color: #ff5959; }
+    25% { background-color: #ffb84c; }
+    50% { background-color: #4cd964; }
+    75% { background-color: #007aff; }
+    100% { background-color: #ff5959; }
+}
+
+.add-person {
+    margin-bottom: 15px;
+}
+
+.add-person input, .add-person select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.add-person input {
+    width: 50%;
+}
+
+.add-person select {
+    width: 25%;
+    margin-left: 5px;
+}
+
+.add-person button {
+    padding: 8px 12px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.add-person button:hover {
+    background: #0056b3;
+}
+
+.filter-option {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.generate-btn {
+    background: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.generate-btn:hover {
+    background: #218838;
+}
+
+.pairs-list {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.pair {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+    border-left: 4px solid #28a745;
+}

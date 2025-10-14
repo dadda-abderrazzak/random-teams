@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Créateur de Binômes Équilibrés</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎲 Créateur de Binômes Équilibrés</h1>
+
+        <div class="add-person">
+            <input type="text" id="newPerson" placeholder="Ajouter une personne...">
+            <select id="newLevel">
+                <option value="1">Niveau 1</option>
+                <option value="2">Niveau 2</option>
+                <option value="3">Niveau 3</option>
+                <option value="4">Niveau 4</option>
+                <option value="5">Niveau 5</option>
+            </select>
+            <button id="addBtn">Ajouter</button>
+        </div>
+
+        <div class="filter-option">
+            <label>
+                <input type="checkbox" id="levelFilter">
+                Activer le filtre d'équilibrage des niveaux
+            </label>
+        </div>
+
+        <div id="personList" class="person-list"></div>
+
+        <button id="generateBtn" class="generate-btn">Générer les Binômes</button>
+
+        <div id="pairsList" class="pairs-list"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
