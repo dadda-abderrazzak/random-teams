@@ -8,19 +8,21 @@ const levelFilterCheckbox = document.getElementById('levelFilter');
 
 // Liste statique initiale
 let people = [
-    { name: "DADDA", level: 3 },
-    { name: "GOUNANE", level: 4 },
-    { name: "FARID", level: 3 },
-    { name: "BADR", level: 4 },
-    { name: "BANAOUI", level: 5 },
-    { name: "SARHIR", level: 5 },
-    { name: "YOUSFI", level: 3 },
-    { name: "ABDESSAMAD", level: 3 },
-    { name: "HASSAN", level: 2 },
-    { name: "AIT AHMED", level: 5 },
     { name: "MAAMI", level: 5 },
-    { name: "ZITANE", level: 4 },
-    { name: "EL KHOUZIRI", level: 5 }
+    { name: "BANAOUI", level: 4 },
+    { name: "SARHIR", level: 4 },
+    { name: "YOUSFI", level: 4 },
+    { name: "LAHMAMSSI", level: 4 },
+    { name: "AIT AHMED", level: 3 },
+    { name: "DADDA", level: 3 },
+    { name: "GOUNANE", level: 3 },
+    { name: "EL KHOUZIRI", level: 3 },
+    { name: "BADR", level: 3 },
+    { name: "A.AITTALB", level: 2 },
+    { name: "ZITANE", level: 2 },
+    { name: "FARID", level: 2 },
+    { name: "ABDESSAMAD", level: 1 },
+    { name: "HASSAN", level: 1 }
 ];
 
 // Afficher la liste
